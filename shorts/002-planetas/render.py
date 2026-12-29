@@ -1,8 +1,8 @@
 """Short 2: caben todos los planetas? Reutiliza el motor del Short 1."""
-import sys,json,subprocess; sys.path.insert(0,'/home/user/short-luna-400km')
+import sys,json,subprocess,os; AQUI=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(AQUI,'../../motor'))
 import render as B
 from render import *
-A2='/home/user/short-planetas/assets/'
+A2=AQUI+'/assets/'
 PL=[('mercury',4879,'MERCURIO'),('venus_atmosphere',12104,'VENUS'),('mars',6779,'MARTE'),('jupiter',139822,'JÚPITER'),('saturn',116464,'SATURNO'),('uranus',50724,'URANO'),('neptune',49244,'NEPTUNO')]
 EV=['mercurio','venus','marte','jupiter','saturno','urano','neptuno']
 GM,GA,RT,RL=376292.,396500.,6371.,1737.
