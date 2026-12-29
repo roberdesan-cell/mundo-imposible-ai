@@ -22,12 +22,14 @@ Canal `UCLgrlnYSORIpqxQgW4HgEqw`. Metricool: marca `9414955`, zona Europe/Madrid
 - La transcripción de `audio.py` coincide con el guion y no hay palabras de más (la voz a veces balbucea al final de una línea: recortar o regenerar esa línea).
 - Hoja de fotogramas revisada: texto legible, nada cortado ni tapado.
 - 1080x1920, 25 a 40 s, sonido cerca de -14 LUFS.
+- Final sin despedida: pedir la suscripción antes de la respuesta final y enlazar el último plano con el primero.
+- Español neutro: la mayoría del público es de América.
 - Cada vídeo con idea, escena y estructura propias: YouTube no monetiza vídeos hechos en serie con plantilla.
 - Solo imágenes propias o con licencia comercial confirmada, con su crédito en la descripción.
 - `isAiGeneratedContent: true`, `madeForKids: false`.
 
 ## Comentarios
-Contestar preguntas y comentarios con contenido, breve, amable y con datos correctos. Si alguien señala un error, comprobarlo y reconocerlo si tiene razón. No contestar a insultos ni spam, no discutir, no repetir la misma frase, no pedir suscripciones, no fingir ser una persona si preguntan. Dudas delicadas o legales: dejarlas para el dueño.
+Cuenta de Windsor.ai para acciones: `294863`. No contestar dos veces: mirar `comment_reply_count` y `estado.md`. Contestar preguntas y comentarios con contenido, breve, amable y con datos correctos. Si alguien señala un error, comprobarlo y reconocerlo si tiene razón. No contestar a insultos ni spam, no discutir, no repetir la misma frase, no pedir suscripciones, no fingir ser una persona si preguntan. Dudas delicadas o legales: dejarlas para el dueño.
 
 ## Producir un Short
 Carpeta `shorts/NNN-nombre/` con `voz.txt` (una línea por frase), `audio.py`, `render.py`, `publicar.md`. Partir del 002, que importa `motor/render.py`.
