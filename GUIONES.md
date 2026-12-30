@@ -36,7 +36,7 @@ Cálculo (corregido): suman 380.016 km. Entre las superficies de la Tierra y la 
 ## 3. El mismo salto en cada mundo
 **Plano 1:** una persona salta y pasa por encima de un rascacielos.
 
-> En la Tierra saltas 45 centímetros. Con ese mismo impulso, en Marte, metro veinte. En la Luna, 2 metros 70: tocarías el techo de tu casa. En Júpiter, si tuviera suelo, 18 centímetros. Pero en Fobos, una luna de Marte… subirías unos 800 metros. Como el edificio más alto del mundo. Y tardarías unos 18 minutos en volver a tocar el suelo. Suscríbete: en el próximo, el asteroide más grande que ha visto un dinosaurio.
+> En la Tierra saltas 45 centímetros. Con ese mismo impulso, en Marte, metro veinte. En la Luna, 2 metros 70: tocarías el techo de tu casa. En Júpiter, si tuviera suelo, 18 centímetros. Pero en Fobos, una luna de Marte… subirías unos 800 metros. Como el edificio más alto del mundo. Y tardarías casi 20 minutos en volver a tocar el suelo. Suscríbete: en el próximo, el asteroide más grande que ha visto un dinosaurio.
 
 Cálculo: mismo impulso, sin traje. Fobos: gravedad media 0,0057 m/s²; varía según el punto.
 
