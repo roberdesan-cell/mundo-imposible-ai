@@ -7,7 +7,7 @@
 | Short | Estado |
 |---|---|
 | 001 Luna a 400 km | Hecho. BLOQUEADO: licencia sin confirmar de los clips de Mixkit 3428, 3130 y 4183. Confirmarla o rehacer los fondos |
-| 002 Planetas | Programado en Metricool: 30 dic 2026, 16:00 |
+| 002 Planetas | Publicado el 30 dic 2026, 16:00: `uQGSdRbjuUU` |
 | 003 El mismo salto en cada mundo | Programado en Metricool: 31 dic 2026, 16:00. Primer vídeo con final en bucle |
 | 004 El asteroide de los dinosaurios | Siguiente |
 
@@ -29,3 +29,5 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - Comentarios nuevos: ninguno.
 - Producción: un solo proceso de voz a la vez (dos en paralelo van 20 veces más lentos). Toda la producción lleva unos 20 minutos.
 - A comparar: retención final del 002 (con despedida) y del 003 (en bucle).
+- 18:39: el 002 se publicó a las 16:00 (`uQGSdRbjuUU`), con su primer comentario. 645 visitas en 2 h 40 min. 57 suscriptores.
+- El turno se quedó parado unas 8 horas justo antes de programar el 003 y siguió a las 18:39. Causa sin confirmar.
