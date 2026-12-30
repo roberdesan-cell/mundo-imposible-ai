@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Metricool_Social_Media_Management__createScheduledPost",
+      "mcp__Windsor_ai_for_Social_Media__youtube_reply_to_comment"
+    ]
+  }
+}
