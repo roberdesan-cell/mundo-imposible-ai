@@ -43,3 +43,5 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - 004: subtítulos a 1205 px en las escenas con personaje abajo, para no taparlo.
 - Voz de los Shorts hechos a mano: ElevenLabs, «Faraón 3» (dato del dueño). Pendiente: saber si su plan es de pago (el gratis no da licencia comercial) y pedirle la clave por el formulario seguro, nunca por el chat.
 - ElevenLabs: el dueño tiene el plan gratis (sin licencia comercial). No usar esa voz por ahora. Revisar tras tener datos de 48 h y retención de 003 y 004. Pendiente: saber con qué plan se hicieron los Shorts antiguos, por si afecta a la monetización.
+- **Corrección:** el plan de ElevenLabs es Starter, de pago y activo (comprobado en la cuenta): 30.122 créditos al mes, se renuevan el 14 de enero. «El Faraon 3» está en la cuenta. Clave guardada en el entorno `mundo-imposible-ai`, no en el repositorio.
+- Motor nuevo: `motor/voz11.py` (unos 500 créditos por Short). El 003 y el 004 salen con la voz anterior; el 005 será el primero con «Faraón 3». Comparar a igual edad.

@@ -33,7 +33,7 @@ Cuenta de Windsor.ai para acciones: `294863`. No contestar dos veces: mirar `com
 
 ## Producir un Short
 Carpeta `shorts/NNN-nombre/` con `voz.txt` (una línea por frase), `audio.py`, `render.py`, `publicar.md`. Partir del 002, que importa `motor/render.py`.
-1. `.venv-voz/bin/python motor/voz.py shorts/NNN-nombre`
+1. Voz: `python3 motor/voz11.py shorts/NNN-nombre` (ElevenLabs, «El Faraon 3», desde el 005; cuidar los créditos del plan). Reserva si falla: `.venv-voz/bin/python motor/voz.py shorts/NNN-nombre`
 2. `python3 audio.py cb 1.1` (tiempos en `assets/T.json`, mezcla en `assets/mix.wav`)
 3. `python3 render.py assets/T.json --still 3 10 20` y luego `python3 render.py assets/T.json ../../videos/NNN-nombre.mp4`
 4. Push, comprobar que `https://raw.githubusercontent.com/roberdesan-cell/mundo-imposible-ai/main/videos/NNN-nombre.mp4` responde 200 y programar con esa dirección (`type: short`, `privacy: public`).
