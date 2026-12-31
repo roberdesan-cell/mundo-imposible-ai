@@ -41,3 +41,4 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - Comentarios nuevos de espectadores: ninguno.
 - El dueño prefiere la voz de los Shorts hechos a mano. Se mantiene la actual; si bajan las visitas, probar a cambiar solo la voz en un vídeo.
 - 004: subtítulos a 1205 px en las escenas con personaje abajo, para no taparlo.
+- Voz de los Shorts hechos a mano: ElevenLabs, «Faraón 3» (dato del dueño). Pendiente: saber si su plan es de pago (el gratis no da licencia comercial) y pedirle la clave por el formulario seguro, nunca por el chat.
