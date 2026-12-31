@@ -9,7 +9,8 @@
 | 001 Luna a 400 km | Hecho. BLOQUEADO: licencia sin confirmar de los clips de Mixkit 3428, 3130 y 4183. Confirmarla o rehacer los fondos |
 | 002 Planetas | Publicado el 30 dic 2026, 16:00: `uQGSdRbjuUU` |
 | 003 El mismo salto en cada mundo | Programado en Metricool: 31 dic 2026, 16:00. Primer vídeo con final en bucle |
-| 004 El asteroide de los dinosaurios | Siguiente |
+| 004 El asteroide de los dinosaurios | Programado en Metricool: 1 ene 2027, 16:00 |
+| 005 ¿Y si pudieras oír el Sol? | Siguiente |
 
 ### Datos internos (Windsor.ai, 1 a 29 de diciembre; cuenta de acciones `294863`)
 - El plan de Windsor.ai es de prueba y solo da los últimos 30 días.
@@ -31,3 +32,12 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - A comparar: retención final del 002 (con despedida) y del 003 (en bucle).
 - 18:39: el 002 se publicó a las 16:00 (`uQGSdRbjuUU`), con su primer comentario. 645 visitas en 2 h 40 min. 57 suscriptores.
 - El turno se quedó parado unas 8 horas justo antes de programar el 003 y siguió a las 18:39. Causa sin confirmar.
+
+## 31 dic 2026
+- 57 suscriptores (+1 desde ayer por la mañana), 14 Shorts públicos.
+- 002 Planetas: 1.111 visitas y 8 me gusta (0,7 %) en unas 17 h 30 min. Retención aún sin datos.
+- Referencia, visitas del día de publicación (unas 15 h) de los Shorts del espacio hechos a mano: Luna 63.018, gravedad 5.617, Sol 3.000, planetas cerca 2.311, agujero negro 1.900, anillos 1.586, Saturno 1.341, ascensor 1.078. Mediana sin la Luna: 1.900. El 002 queda en la parte baja, al nivel del ascensor. Un solo vídeo no basta para concluir.
+- «Planetas cerca» (27 dic) creció el segundo día: 2.104 visitas más. No juzgar un Short por el primer día.
+- Comentarios nuevos de espectadores: ninguno.
+- El dueño prefiere la voz de los Shorts hechos a mano. Se mantiene la actual; si bajan las visitas, probar a cambiar solo la voz en un vídeo.
+- 004: subtítulos a 1205 px en las escenas con personaje abajo, para no taparlo.
