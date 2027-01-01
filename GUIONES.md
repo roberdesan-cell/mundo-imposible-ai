@@ -54,3 +54,14 @@ Etiqueta: ESTIMACIÓN (unos 10 km, unos 20 km/s; la ola sale de simulaciones).
 
 Etiqueta: ESTIMACIÓN el volumen, CÁLCULO los tiempos (sonido a 343 m/s).
 
+# Segunda tanda (1 ene 2027)
+Los dos mejores del canal (Luna cerca y gravedad) ponen algo enorme o imposible en un sitio cotidiano y se entienden sin leer el título. Cifras por calcular o contrastar antes de grabar.
+
+## 6. La Luna cayendo hacia la Tierra
+Desde una calle, la Luna crece cada vez más. ¿Cuántos días tardaría en caer si se parase? ¿Qué pasaría con las mareas antes del choque? El último plano vuelve a la Luna normal.
+
+## 7. Un cubito de estrella de neutrones sobre una mesa
+Un terrón de azúcar que pesa como una montaña. ¿Qué pasa si lo sueltas en tu cocina?
+
+## 8. La Tierra girando el doble de rápido
+Días de 12 horas: qué pesarías en el ecuador y a qué velocidad dejarías de tocar el suelo.

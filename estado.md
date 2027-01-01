@@ -10,7 +10,8 @@
 | 002 Planetas | Publicado el 30 dic 2026, 16:00: `uQGSdRbjuUU` |
 | 003 El mismo salto en cada mundo | Programado en Metricool: 31 dic 2026, 16:00. Primer vídeo con final en bucle |
 | 004 El asteroide de los dinosaurios | Programado en Metricool: 1 ene 2027, 16:00 |
-| 005 ¿Y si pudieras oír el Sol? | Siguiente |
+| 005 Así sonaría el Sol | Programado en Metricool: 2 ene 2027, 16:00. Primero con «El Faraon 3» |
+| 006 La Luna cayendo hacia la Tierra | Siguiente |
 
 ### Datos internos (Windsor.ai, 1 a 29 de diciembre; cuenta de acciones `294863`)
 - El plan de Windsor.ai es de prueba y solo da los últimos 30 días.
@@ -46,3 +47,12 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - **Corrección:** el plan de ElevenLabs es Starter, de pago y activo (comprobado en la cuenta): 30.122 créditos al mes, se renuevan el 14 de enero. «El Faraon 3» está en la cuenta. Clave guardada en el entorno `mundo-imposible-ai`, no en el repositorio.
 - Motor nuevo: `motor/voz11.py` (unos 500 créditos por Short). El 003 y el 004 salen con la voz anterior; el 005 será el primero con «Faraón 3». Comparar a igual edad.
 - El dueño ha oído la muestra y confirma «El Faraon 3» desde el 005 (31 dic).
+
+## 1 ene 2027
+- 59 suscriptores (+2), 141.089 visitas, 15 Shorts públicos.
+- 003 Salto (`LKtyp8B3tMI`): 997 visitas y 10 me gusta (1,0 %) en unas 17 h 30 min. El 002 tenía 1.111 a esa edad y ahora 1.216 (8 me gusta): casi parado en su segundo día.
+- Los dos primeros Shorts automáticos quedan por debajo de la mediana del primer día de los hechos a mano (1.900, sin la Luna). Con dos vídeos la señal es débil, pero va en la misma dirección.
+- Retención del 002 y 003: sin datos. Windsor llega hasta el 29 dic.
+- «Planetas cerca»: retención media de 95,7 % y 100,2 % en sus dos primeros días. Es la vara de medir.
+- Comentarios nuevos de espectadores: ninguno.
+- 005: el rugido sube la mezcla; `render.py` final a +0,5 dB para quedar en -14,2 LUFS.
