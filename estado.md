@@ -56,3 +56,5 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - «Planetas cerca»: retención media de 95,7 % y 100,2 % en sus dos primeros días. Es la vara de medir.
 - Comentarios nuevos de espectadores: ninguno.
 - 005: el rugido sube la mezcla; `render.py` final a +0,5 dB para quedar en -14,2 LUFS.
+- Parones al programar: 30 dic (8 h 37 min), 31 dic (5 h 31 min) y 1 ene (4 h 33 min). Siempre en `createScheduledPost`. Causa probable: la sesión arranca en `/home/user` y no lee los permisos del repositorio. Comprobar si el 2 ene se programa sin espera.
+- 1 ene, 14:24: el 003 sigue en 999 visitas. Se ha parado antes de las 24 h.
