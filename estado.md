@@ -11,7 +11,8 @@
 | 003 El mismo salto en cada mundo | Programado en Metricool: 31 dic 2026, 16:00. Primer vídeo con final en bucle |
 | 004 El asteroide de los dinosaurios | Programado en Metricool: 1 ene 2027, 16:00 |
 | 005 Así sonaría el Sol | Programado en Metricool: 2 ene 2027, 16:00. Primero con «El Faraon 3» |
-| 006 La Luna cayendo hacia la Tierra | Siguiente |
+| 006 La Luna se frena y cae | Programado en Metricool: 3 ene 2027, 16:00 |
+| 007 Un cubito de estrella de neutrones | Siguiente |
 
 ### Datos internos (Windsor.ai, 1 a 29 de diciembre; cuenta de acciones `294863`)
 - El plan de Windsor.ai es de prueba y solo da los últimos 30 días.
@@ -58,3 +59,12 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - 005: el rugido sube la mezcla; `render.py` final a +0,5 dB para quedar en -14,2 LUFS.
 - Parones al programar: 30 dic (8 h 37 min), 31 dic (5 h 31 min) y 1 ene (4 h 33 min). Siempre en `createScheduledPost`. Causa probable: la sesión arranca en `/home/user` y no lee los permisos del repositorio. Comprobar si el 2 ene se programa sin espera.
 - 1 ene, 14:24: el 003 sigue en 999 visitas. Se ha parado antes de las 24 h.
+
+## 2 ene 2027
+- 60 suscriptores (+1), 142.312 visitas, 16 Shorts públicos.
+- 004 Asteroide (`odzLkfc5ef0`): 1.010 visitas y 5 me gusta (0,5 %) en unas 17 h 30 min. 003: 1.011 (10 me gusta). 002: 1.227 (8 me gusta).
+- **Los tres primeros automáticos se paran cerca de las 1.000-1.200 visitas.** Parece el tope de la primera prueba de YouTube (interpretación, no dato).
+- **Retención del 002, primer dato: 92,3 % de media** (1.128 visitas, 518 con interés, 46 %). «Planetas cerca» tuvo 95,7 % y 51 % su primer día. La gente se queda: la voz anterior no parece la causa principal de las pocas visitas.
+- Curva del 002: 0,91 a la mitad, 0,79 al 88 % y 0,42 al final. La caída está justo en la despedida. El 003 y siguientes ya no la llevan.
+- Me gusta: 0,5-1,0 % en los automáticos; 2,3 % en gravedad. Hipótesis a probar: más emoción y peligro cercano, menos comparación de cifras. El 006 va por ahí.
+- Comentarios nuevos de espectadores: ninguno.

@@ -119,7 +119,7 @@ def capa(t,T):
         if t>=e['doble']-.1 and u<m-.3: tx((540,1190),'EL DOBLE',90*pop(e['doble']-.1),AM)
         if t>=e['nueve']-.1: tx((300,880),'×9',150*pop(e['nueve']-.1),AM,sw=11); tx((300,975),'fuerza de marea',40,(235,238,245),we=700)
     if i==3: q=max(0,(TC-s3(u,dd))/60); tx((540,225),f'faltan {int(round(q))} min',80,AM if q>20 else (255,90,80),sw=10)
-    if i==4: q=600*(1-float(np.clip(u/dd,0,1))); tx((540,225),f'{int(q//60)}:{int(q%60):02d}',120,(255,90,80),sw=11)
+    if i==4: q=600*(1-float(np.clip(u/dd,0,1))); tx((60,235),f'{int(q//60)}:{int(q%60):02d}',110,(255,90,80),'lm',sw=11)
     if i==5 and t>=e['mil']-.5: tx((540,235),'35.000 km/h',100*pop(e['mil']-.5),AM,sw=11)
     cy=1490 if i not in(4,5) else 1470
     for cp in T['caps']:
