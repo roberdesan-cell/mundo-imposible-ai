@@ -68,3 +68,4 @@ Contestados el 29 dic: 3 (`Ugz33l…`, `UgxDs-…`, `Ugyv3M…`). Sin contestar 
 - Curva del 002: 0,91 a la mitad, 0,79 al 88 % y 0,42 al final. La caída está justo en la despedida. El 003 y siguientes ya no la llevan.
 - Me gusta: 0,5-1,0 % en los automáticos; 2,3 % en gravedad. Hipótesis a probar: más emoción y peligro cercano, menos comparación de cifras. El 006 va por ahí.
 - Comentarios nuevos de espectadores: ninguno.
+- Programar el 006 tardó 5 minutos, no horas. El dueño estaba en el chat, así que no confirma del todo el arreglo de los permisos: volver a mirar el 3 ene.
